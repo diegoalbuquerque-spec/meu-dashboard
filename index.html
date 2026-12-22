@@ -13,7 +13,7 @@
   img { max-width: 100%; }
   [hidden] { display: none !important; }
 </style>
-  <link rel="stylesheet" href="ajustes.css?v=202612211738">
+  <link rel="stylesheet" href="ajustes.css?v=202612221533">
   <link rel="stylesheet" href="ajustes2.css?v=2">
   <script defer src="ajustes.js?v=1"></script>
   <script defer src="textos.js?v=2"></script>
@@ -383,15 +383,15 @@
 
     <div class="note">
       <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.4"/><path d="M8 4.6v4.2M8 11.2v.2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
-      <div><b>Dados reais</b> da aba <span class="mono">Respostas do formulário</span>, lidos em 21/12/2026 17h38. São as 87 solicitações que existem nessa base — ela começou em 02/09. O histórico anterior (70 solicitações desde 25/06) está na planilha antiga e não tem coluna de status, por isso não entra aqui. Os quatro filtros acima funcionam sobre esses registros — tudo na página recalcula.</div>
+      <div><b>Dados reais</b> da aba <span class="mono">Respostas do formulário</span>, lidos em 22/12/2026 15h33. São as 88 solicitações que existem nessa base — ela começou em 02/09. O histórico anterior (70 solicitações desde 25/06) está na planilha antiga e não tem coluna de status, por isso não entra aqui. Os quatro filtros acima funcionam sobre esses registros — tudo na página recalcula.</div>
     </div>
 
     <div class="filters">
       <div class="ctl range">
         <span class="k">Período</span>
-        <input type="date" id="f-from" aria-label="Data inicial" min="2026-09-02" max="2026-12-21" value="2026-09-02">
+        <input type="date" id="f-from" aria-label="Data inicial" min="2026-09-02" max="2026-12-22" value="2026-09-02">
         <span class="dash">–</span>
-        <input type="date" id="f-to" aria-label="Data final" min="2026-09-02" max="2026-12-21" value="2026-12-21">
+        <input type="date" id="f-to" aria-label="Data final" min="2026-09-02" max="2026-12-22" value="2026-12-22">
       </div>
       <div class="ctl">
         <span class="k">Status</span>
@@ -767,7 +767,7 @@ END</code></pre>
   "use strict";
 
   /* ================= dados reais (9 registros, leitura 09/09/2026 18h28) ================= */
-  var TODAY = "2026-12-21";
+  var TODAY = "2026-12-22";
   var ROWS = [
     { prot: null, data: "2026-09-02", motivo: "Dúvidas fornecedor e produto", depto: "Jurídico", quem: "Henrique Amorim Guarnieri", status: "Concluída" },
     { prot: null, data: "2026-09-03", motivo: "Acessos", depto: "Jurídico", quem: "Henrique Amorim Guarnieri", status: "Concluída" },
@@ -855,7 +855,8 @@ END</code></pre>
     { prot: "1797443205", data: "2026-12-16", motivo: "Acessos", depto: "Compras", quem: "David Casal Barbosa", status: "Pendente" },
     { prot: "1797622561", data: "2026-12-18", motivo: "Dúvidas fornecedor e produto", depto: "Compras", quem: "David Casal Barbosa", status: "Pendente" },
     { prot: "1797875430", data: "2026-12-21", motivo: "Dúvidas fornecedor e produto", depto: "Compras", quem: "David Casal Barbosa", status: "Pendente" },
-    { prot: "1797878670", data: "2026-12-21", motivo: "Dúvidas fornecedor e produto", depto: "Financeiro", quem: "Amanda Chagas", status: "Pendente" }
+    { prot: "1797878670", data: "2026-12-21", motivo: "Dúvidas fornecedor e produto", depto: "Financeiro", quem: "Amanda Chagas", status: "Pendente" },
+    { prot: "1797963445", data: "2026-12-22", motivo: "Acessos", depto: "Operações", quem: "Marcos Augusto", status: "Pendente" }
   ];
   var DONE = "Concluída";
 
@@ -1168,7 +1169,7 @@ END</code></pre>
     count: document.getElementById("f-count"),
     clear: document.getElementById("f-clear")
   };
-  var DEFAULTS = { from: "2026-09-02", to: "2026-12-21" };
+  var DEFAULTS = { from: "2026-09-02", to: "2026-12-22" };
 
   function fillSelect(el, values) {
     values.forEach(function (v) {
